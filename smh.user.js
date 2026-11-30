@@ -2,7 +2,7 @@
 // @name         Smh dang bai fb kenh 1 CHAY THAT 6.15
 // @name:vi      Smh đăng bài FB kênh 1 (tự cập nhật — xem số bản trên popup)
 // @namespace    smh-dang-bai-fb-kenh1-chay-that
-// @version      6.37.1
+// @version      6.37.2
 // @description  Tự đăng bài mỗi ngày lên 3 fanpage: kênh 1 "Vòng Trầm Hương Sơn Mộc Hương ." (9 bài), kênh 2 "Trầm Hương Thủ Đức Sơn Mộc Hương" và kênh 3 "Sơn Mộc Hương - Trầm Chuẩn - Giá Chuẩn" (video theo sheet) — 1 file dùng chung cho Máy Giao (máy chính) và Máy Cao (máy dự phòng)
 // @match        https://www.facebook.com/*
 // @match        https://zgml41unmm8.sg.larksuite.com/wiki/*
@@ -52,7 +52,7 @@
   const MAY = lay('may6', '');                 // 'GIAO' | 'CAO' | '' (chưa chọn)
   const LA_GIAO = MAY === 'GIAO', LA_CAO = MAY === 'CAO';
   const TEN_MAY = LA_GIAO ? 'Máy Giao' : LA_CAO ? 'Máy Cao' : 'Máy chưa chọn';
-  const PHIEN_BAN = '6.37.1';
+  const PHIEN_BAN = '6.37.2';
   const TEN_HE_THONG = 'Đăng bài fb kênh 1';
   // mã riêng của tab này (giữ nguyên khi tải lại chính tab này; tab mới mở → mã mới)
   const MA_TAB = (() => { let id = null; try { id = sessionStorage.getItem('smhdb_ma_tab'); } catch (e) { /* */ }
@@ -247,7 +247,7 @@
       'Lời khẳng định thịnh vượng', 'Đón nhận năng lượng tốt lành', 'Manifest may mắn trong tuần mới', 'Năng lượng tài chính dồi dào',
     ],
     // ---- báo cáo tuần Khanh Trầm Hương (chỉ Máy Cao) ----
-    KHANH_BAT: true,
+    KHANH_BAT: false, // (6.37.2) bỏ hẳn báo cáo tuần Khanh Trầm Hương
     KHANH_URL: 'https://www.facebook.com/100063806572484',
     KHANH_TEN: 'Khanh Trầm Hương',
     KHANH_GIO: '19:00',
@@ -5777,6 +5777,7 @@
   }
   async function tiepKhanh() {
     const kd = lay('khanh_dang', null); if (!kd) return false;
+    if (CAI_DAT.KHANH_BAT === false) { luu('khanh_dang', null); return false; } // (6.37.2) đã bỏ báo cáo Khanh → huỷ việc dở
     const huy = (lyDo, giuSlot) => { luu('khanh_dang', null); if (giuSlot && !kd.thu) { const s = lay('khanh', null) || {}; luu('khanh', Object.assign({}, s, { slot: kd.slotTruoc })); } ghi(`${CAI_DAT.KHANH_TEN}: ${lyDo}`); if (!dungTrang()) setTimeout(() => { if (!dangBan && !lay('dang_do', null) && Date.now() - (window.__smhChuanBi || 0) > 90000) veTrang(); }, 1500); };
     if (Date.now() - kd.luc > 12 * 60000) { huy('quá thời gian → chờ lần thử sau'); return true; }
     if (!laTabChinh()) return false;
@@ -6996,7 +6997,7 @@
   const TEN_LOAI_CMT = { b1: 'Bài 1', b2: 'Bài 2', b3: 'Bài 3', video: 'Video', manifest: 'Manifest' };
   function nhapCmt() { if (!ui6.cmt) { const c = cauHinhCmt(); ui6.cmt = { goc: c.goc, goc1: c.goc1, gocHx: c.gocHx, link: c.link, cta: c.cta.join('\n'), bat: c.bat, loai: Object.assign({}, c.loai), kenh: Object.assign({}, c.kenh), sua: false }; } return ui6.cmt; }
   function cmtTuNhap(n) { return { goc: n.goc.replace(/\s+$/, ''), goc1: String(n.goc1 || '').replace(/\s+$/, ''), gocHx: String(n.gocHx || '').replace(/\s+$/, ''), link: n.link.trim(), cta: n.cta.split('\n').map((x) => x.trim()).filter(Boolean), bat: !!n.bat, loai: n.loai, kenh: n.kenh }; }
-  function nhapThe() { if (!ui6.the) { const k = khoThe(); ui6.the = { video: k.video.join('\n'), video2: k.video2.join('\n'), video3: k.video3.join('\n'), video4: k.video4.join('\n'), manifest: k.manifest.join('\n'), sua: false }; } return ui6.the; }
+  function nhapThe() { if (!ui6.the) { const k = khoThe(); ui6.the = { video: k.video.join('\n'), video2: k.video2.join('\n'), video3: k.video3.join('\n'), video4: k.video4.join('\n'), video5: (k.video5 || []).join('\n'), manifest: k.manifest.join('\n'), sua: false }; } return ui6.the; }
   const truongThe = () => ((ui6.kenhThe || 1) === 1 ? 'video' : 'video' + ui6.kenhThe); // (6.19.3) ô thẻ video đang sửa của kênh nào
   const dsThe = (x) => String(x || '').split('\n').map((y) => y.trim()).filter(Boolean);
   function tabComment() {
@@ -7024,7 +7025,7 @@
     const hCmt = h; h = ''; // (6.27.1) tách phần Comment / phần Thẻ
     // ---- kho thẻ video / manifest ----
     const t = nhapThe(); const kt = khoThe(); const dbt = lay('the6_dongbo', 0);
-    const dem = (x) => x.split('\n').map((y) => y.trim()).filter(Boolean).length;
+    const dem = (x) => String(x || '').split('\n').map((y) => y.trim()).filter(Boolean).length;
     h += `<div class="the-nd"><h4>🏷 Kho thẻ <span class="mo">(Video · Manifest — mỗi bài tự bốc ${CAI_DAT.SO_THE} thẻ, các bài trong ngày lấy bộ khác nhau)</span></h4>
       <div class="cmt2cot"><div><div class="mo"><b>Thẻ cho Video</b> — mỗi kênh 1 kho riêng, mỗi dòng 1 thẻ</div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 6px">${KENH_ALL.map((c) => `<button class="tg ${(ui6.kenhThe || 1) === c ? 'ok' : ''}" data-a="chonkenhthe" data-k="${c}" title="${esc(CAI_DAT.KENH[c].ten)}">${CAI_DAT.KENH[c].anSo ? '' : 'Kênh ' + c + ' · '}${esc(CAI_DAT.KENH[c].ngan)} <b>${dem(t[c === 1 ? 'video' : 'video' + c])}</b></button>`).join('')}</div>
@@ -7139,7 +7140,7 @@
     if (!el) { el = document.createElement('div'); el.id = 'smhfb'; document.body.appendChild(el); }
     const dangGo = el.contains(document.activeElement) && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !/^(checkbox|file|radio|button)$/.test(document.activeElement.type || '');
     const moRong = uiTab.moRong && !!MAY;
-    const tabs = [['homnay', 'Hôm nay'], ['ngaymai', 'Ngày mai'], ['saptoi', 'Sắp tới'], ['homqua', 'Hôm qua'], ['manifest', 'Manifest'], ['comment', 'Comment & Thẻ'], ['mucdat', 'Mức đặt'], ['hethong', 'Hệ thống'], ['khanh', 'Khanh TH'], ['chiso', 'Chỉ số tuần']].filter(([k]) => !((k === 'khanh' || k === 'chiso') && !LA_CAO)); // (6.20) tab Chỉ số tuần (Máy Cao)
+    const tabs = [['homnay', 'Hôm nay'], ['ngaymai', 'Ngày mai'], ['saptoi', 'Sắp tới'], ['homqua', 'Hôm qua'], ['manifest', 'Manifest'], ['comment', 'Comment & Thẻ'], ['mucdat', 'Mức đặt'], ['hethong', 'Hệ thống'], ['chiso', 'Chỉ số tuần']].filter(([k]) => !((k === 'khanh' || k === 'chiso') && !LA_CAO)); // (6.20) tab Chỉ số tuần (Máy Cao)
     const tabLuu = ({ nhatky: 'hethong', lichsu: 'homnay' })[lay('ui_tab6', 'homnay')] || lay('ui_tab6', 'homnay'); const tab = tabs.some(([k]) => k === tabLuu) ? tabLuu : 'homnay';
     const t = trangThaiChung(); const dsViec = MAY ? viecCanXuLy() : [];
     if (t.den === 'xanh' && dsViec.length) t.den = 'vang';
@@ -7161,7 +7162,7 @@
     if (moRong) {
       const huy = (n) => (n ? ` <span class="chip loi">${n}</span>` : '');
       const dem = { homnay: dsViec.length, saptoi: tn.filter((x) => x.i > 0).length, manifest: nhacInfo() ? 0 : '!' };
-      const noiDung = tab === 'saptoi' ? tabSapToi() : tab === 'ngaymai' ? tabNgayMai() : tab === 'homqua' ? tabHomQua() : tab === 'manifest' ? tabManifest() : tab === 'comment' ? tabComment() : tab === 'mucdat' ? tabMucDat() : tab === 'hethong' ? tabHeThongGop() : tab === 'khanh' ? tabKhanh() : tab === 'chiso' ? tabChiSo() : tabHomNay();
+      let noiDung; try { noiDung = tab === 'saptoi' ? tabSapToi() : tab === 'ngaymai' ? tabNgayMai() : tab === 'homqua' ? tabHomQua() : tab === 'manifest' ? tabManifest() : tab === 'comment' ? tabComment() : tab === 'mucdat' ? tabMucDat() : tab === 'hethong' ? tabHeThongGop() : tab === 'khanh' ? tabKhanh() : tab === 'chiso' ? tabChiSo() : tabHomNay(); } catch (e) { console.log('[smh6] tab lỗi', e); noiDung = `<div class="the-nd"><div class="mo">Tab này đang lỗi (${esc(e.message)}) — bấm tab khác.</div></div>`; } // (6.37.2) 1 tab lỗi không làm hỏng cả popup
       html += `<div class="tabs">${tabs.map(([k, ten]) => `<button class="tab ${tab === k ? 'chon' : ''}" data-tab="${k}">${ten}${huy(dem[k])}</button>`).join('')}</div>
         <div class="nd">${noiDung}</div>
         <div class="foot"><div class="chan"><button class="nut ${tamDung() ? 'vang' : ''}" data-a="tamdung">${tamDung() ? '▶ Chạy lại (' + conTamDung() + ')' : '⏸ Tạm dừng'}</button></div>

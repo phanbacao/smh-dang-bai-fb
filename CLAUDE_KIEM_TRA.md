@@ -524,3 +524,8 @@ Thư mục `D:\GOOGLE DRIVE\Claude\smh-dang-bai-fb\` (gọi tắt là **THƯ M�
 - Tab Lark: bỏ tab rỗng (kênh 5 không có tab) → hết lỗi "tab null không có khối dữ liệu".
 - Nhắc "N ngày chưa kiểm tra thẻ" chỉ hiện ở Máy Cao.
 - Sim mới: k1cho, k1dadang, k1bo, k1bu, cmtcu (đều đạt); hồi quy đạt: ngay, haimay, cmt, k1tay, tay, bai4, thieu, kenh, hx, pagephu, mdui, bangthieu.
+
+## Bản 6.37.2 (30/11/2026)
+- Sửa popup không mở rộng được: tab "Comment & Thẻ" đếm thẻ kênh 5 (page phụ, không có ô thẻ) → `dem(undefined).split` lỗi, cả phần mở rộng không vẽ. `dem` nhận chuỗi rỗng; `nhapThe` có `video5`; nội dung tab bọc try/catch — 1 tab lỗi chỉ hiện dòng báo lỗi, popup vẫn mở.
+- Bỏ hẳn báo cáo tuần Khanh Trầm Hương: `CAI_DAT.KHANH_BAT = false`, ẩn tab "Khanh TH", `tiepKhanh` huỷ việc dở `khanh_dang`.
+- Việc 18/11 (cột G 3 trạng thái, comment kênh 1 4 dòng, ảnh O2 + P2:P10) đã có từ 6.37.1 — không đổi.
