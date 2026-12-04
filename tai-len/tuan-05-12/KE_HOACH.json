@@ -414,32 +414,32 @@
   "thu": "Thứ Hai",
   "time": "10:00",
   "no": 12,
-  "key": "B",
+  "key": "H",
   "variant": 1,
-  "reel": "1560289672412478",
-  "reel_views": "2,3 triệu",
+  "reel": "1021849943516748",
+  "reel_views": "50K",
   "segs": [
    {
-    "clip": "IMG_9023",
-    "ss": 5.85,
+    "clip": "IMG_9115",
+    "ss": 0.2,
     "brand": false,
-    "noflip": false,
+    "noflip": true,
     "prev": 0
    },
    {
-    "clip": "IMG_8995",
+    "clip": "IMG_9008",
     "ss": 0.2,
     "brand": false,
     "noflip": false,
     "prev": 0
    }
   ],
-  "motion": "zout",
-  "fx": "flip",
+  "motion": "panU",
+  "fx": "dust",
   "dust": 3,
   "desc": [
-   "Gia tiên phù hộ 👇",
-   "Bàn thờ gia tiên nhà bạn đặt ở phòng nào?",
+   "Lời cầu nguyện buổi sáng 🙏",
+   "Điều đầu tiên bạn làm mỗi sáng là gì?",
    "#viral #viralreels #tramhuongtaman"
   ]
  },
@@ -525,32 +525,32 @@
   "thu": "Thứ Hai",
   "time": "21:00",
   "no": 15,
-  "key": "H",
+  "key": "B",
   "variant": 1,
-  "reel": "1021849943516748",
-  "reel_views": "50K",
+  "reel": "1560289672412478",
+  "reel_views": "2,3 triệu",
   "segs": [
    {
-    "clip": "IMG_9115",
-    "ss": 0.2,
+    "clip": "IMG_9023",
+    "ss": 5.85,
     "brand": false,
-    "noflip": true,
+    "noflip": false,
     "prev": 0
    },
    {
-    "clip": "IMG_9008",
+    "clip": "IMG_8995",
     "ss": 0.2,
     "brand": false,
     "noflip": false,
     "prev": 0
    }
   ],
-  "motion": "panU",
-  "fx": "dust",
+  "motion": "zout",
+  "fx": "flip",
   "dust": 3,
   "desc": [
-   "Lời cầu nguyện buổi sáng 🙏",
-   "Điều đầu tiên bạn làm mỗi sáng là gì?",
+   "Gia tiên phù hộ 👇",
+   "Bàn thờ gia tiên nhà bạn đặt ở phòng nào?",
    "#viral #viralreels #tramhuongtaman"
   ]
  },
@@ -784,43 +784,6 @@
   "thu": "Thứ Tư",
   "time": "10:00",
   "no": 22,
-  "key": "F",
-  "variant": 0,
-  "reel": "2114936062482320",
-  "reel_views": "86K",
-  "segs": [
-   {
-    "clip": "IMG_9029",
-    "ss": 5.85,
-    "brand": false,
-    "noflip": true,
-    "prev": 0
-   },
-   {
-    "clip": "IMG_9003",
-    "ss": 5.85,
-    "brand": false,
-    "noflip": false,
-    "prev": 0
-   }
-  ],
-  "motion": "zout",
-  "fx": "dust",
-  "dust": 1,
-  "desc": [
-   "5 câu thầm niệm giúp con cái hưởng phước, bình an cả đời 🙏",
-   "Điều bạn mong cho con nhất là gì?",
-   "#viral #viralreels #tramhuongtaman"
-  ]
- },
- {
-  "name": "TA-09-12-1230",
-  "page": "ta",
-  "day": 4,
-  "date": "09/12",
-  "thu": "Thứ Tư",
-  "time": "12:30",
-  "no": 23,
   "key": "H",
   "variant": 1,
   "reel": "1021849943516748",
@@ -847,6 +810,43 @@
   "desc": [
    "Lời cầu nguyện buổi sáng 🙏",
    "Bạn có thói quen cầu nguyện buổi sáng không?",
+   "#viral #viralreels #tramhuongtaman"
+  ]
+ },
+ {
+  "name": "TA-09-12-1230",
+  "page": "ta",
+  "day": 4,
+  "date": "09/12",
+  "thu": "Thứ Tư",
+  "time": "12:30",
+  "no": 23,
+  "key": "F",
+  "variant": 0,
+  "reel": "2114936062482320",
+  "reel_views": "86K",
+  "segs": [
+   {
+    "clip": "IMG_9029",
+    "ss": 5.85,
+    "brand": false,
+    "noflip": true,
+    "prev": 0
+   },
+   {
+    "clip": "IMG_9003",
+    "ss": 5.85,
+    "brand": false,
+    "noflip": false,
+    "prev": 0
+   }
+  ],
+  "motion": "zout",
+  "fx": "dust",
+  "dust": 1,
+  "desc": [
+   "5 câu thầm niệm giúp con cái hưởng phước, bình an cả đời 🙏",
+   "Điều bạn mong cho con nhất là gì?",
    "#viral #viralreels #tramhuongtaman"
   ]
  },
@@ -1524,32 +1524,32 @@
   "thu": "Chủ Nhật",
   "time": "06:45",
   "no": 7,
-  "key": "C",
-  "variant": 1,
-  "reel": "1456209595869597",
-  "reel_views": "625K",
+  "key": "H",
+  "variant": 0,
+  "reel": "1021849943516748",
+  "reel_views": "50K",
   "segs": [
    {
-    "clip": "IMG_9147",
+    "clip": "IMG_9011",
     "ss": 0.2,
     "brand": true,
     "noflip": true,
     "prev": 0
    },
    {
-    "clip": "IMG_8982",
-    "ss": 5.85,
+    "clip": "IMG_8993",
+    "ss": 0.2,
     "brand": true,
     "noflip": true,
     "prev": 0
    }
   ],
-  "motion": "panR",
+  "motion": "panL",
   "fx": "dust",
-  "dust": 3,
+  "dust": 1,
   "desc": [
-   "Mẹo gọi vía đông khách 👇",
-   "Anh chị đã thử mẹo này bao giờ chưa?",
+   "Lời cầu nguyện buổi sáng 🙏",
+   "Câu nào trong lời nguyện anh chị thích nhất?",
    "#tramhuongmoingay #vongtramhuong #sonmochuong"
   ]
  },
@@ -1672,32 +1672,32 @@
   "thu": "Chủ Nhật",
   "time": "17:30",
   "no": 11,
-  "key": "H",
-  "variant": 0,
-  "reel": "1021849943516748",
-  "reel_views": "50K",
+  "key": "C",
+  "variant": 1,
+  "reel": "1456209595869597",
+  "reel_views": "625K",
   "segs": [
    {
-    "clip": "IMG_9011",
+    "clip": "IMG_9147",
     "ss": 0.2,
     "brand": true,
     "noflip": true,
     "prev": 0
    },
    {
-    "clip": "IMG_8993",
-    "ss": 0.2,
+    "clip": "IMG_8982",
+    "ss": 5.85,
     "brand": true,
     "noflip": true,
     "prev": 0
    }
   ],
-  "motion": "panL",
+  "motion": "panR",
   "fx": "dust",
-  "dust": 1,
+  "dust": 3,
   "desc": [
-   "Lời cầu nguyện buổi sáng 🙏",
-   "Câu nào trong lời nguyện anh chị thích nhất?",
+   "Mẹo gọi vía đông khách 👇",
+   "Anh chị đã thử mẹo này bao giờ chưa?",
    "#tramhuongmoingay #vongtramhuong #sonmochuong"
   ]
  },
@@ -1968,32 +1968,32 @@
   "thu": "Thứ Ba",
   "time": "06:45",
   "no": 19,
-  "key": "G",
+  "key": "H",
   "variant": 1,
-  "reel": "2522450374845431",
-  "reel_views": "85K",
+  "reel": "1021849943516748",
+  "reel_views": "50K",
   "segs": [
    {
-    "clip": "IMG_9017",
-    "ss": 2.63,
-    "brand": true,
-    "noflip": true,
-    "prev": 4.280000000000001
+    "clip": "IMG_9022",
+    "ss": 4.9,
+    "brand": false,
+    "noflip": false,
+    "prev": 0
    },
    {
-    "clip": "IMG_9121",
-    "ss": 2.4,
+    "clip": "IMG_9155",
+    "ss": 0.2,
     "brand": false,
     "noflip": true,
-    "prev": 4.050000000000001
+    "prev": 0
    }
   ],
   "motion": "zin",
   "fx": "dust",
-  "dust": 3,
+  "dust": 2,
   "desc": [
-   "Muốn đổi vận phải đổi tần số sống 👇",
-   "Mẹo số mấy anh chị thấy dễ làm nhất?",
+   "Lời cầu nguyện buổi sáng 🙏",
+   "Hôm nay anh chị muốn bớt điều gì để lòng nhẹ hơn?",
    "#tramhuongmoingay #vongtramhuong #sonmochuong"
   ]
  },
@@ -2153,32 +2153,32 @@
   "thu": "Thứ Ba",
   "time": "21:30",
   "no": 24,
-  "key": "H",
+  "key": "G",
   "variant": 1,
-  "reel": "1021849943516748",
-  "reel_views": "50K",
+  "reel": "2522450374845431",
+  "reel_views": "85K",
   "segs": [
    {
-    "clip": "IMG_9022",
-    "ss": 4.9,
-    "brand": false,
-    "noflip": false,
-    "prev": 0
+    "clip": "IMG_9017",
+    "ss": 2.63,
+    "brand": true,
+    "noflip": true,
+    "prev": 4.280000000000001
    },
    {
-    "clip": "IMG_9155",
-    "ss": 0.2,
+    "clip": "IMG_9121",
+    "ss": 2.4,
     "brand": false,
     "noflip": true,
-    "prev": 0
+    "prev": 4.050000000000001
    }
   ],
   "motion": "zin",
   "fx": "dust",
-  "dust": 2,
+  "dust": 3,
   "desc": [
-   "Lời cầu nguyện buổi sáng 🙏",
-   "Hôm nay anh chị muốn bớt điều gì để lòng nhẹ hơn?",
+   "Muốn đổi vận phải đổi tần số sống 👇",
+   "Mẹo số mấy anh chị thấy dễ làm nhất?",
    "#tramhuongmoingay #vongtramhuong #sonmochuong"
   ]
  },
@@ -2412,32 +2412,32 @@
   "thu": "Thứ Năm",
   "time": "06:45",
   "no": 31,
-  "key": "G",
+  "key": "H",
   "variant": 0,
-  "reel": "2522450374845431",
-  "reel_views": "85K",
+  "reel": "1021849943516748",
+  "reel_views": "50K",
   "segs": [
    {
-    "clip": "IMG_9112",
-    "ss": 3.6,
+    "clip": "IMG_9016",
+    "ss": 0.2,
     "brand": false,
     "noflip": false,
     "prev": 0
    },
    {
-    "clip": "IMG_9158",
-    "ss": 3.57,
+    "clip": "IMG_9039",
+    "ss": 0.2,
     "brand": false,
-    "noflip": true,
-    "prev": 0
+    "noflip": false,
+    "prev": 4.8
    }
   ],
-  "motion": "panL",
+  "motion": "zout",
   "fx": "dust",
-  "dust": 3,
+  "dust": 1,
   "desc": [
-   "Muốn đổi vận phải đổi tần số sống 👇",
-   "Mỗi lần gặp ác mộng anh chị thường làm gì?",
+   "Lời cầu nguyện buổi sáng 🙏",
+   "Sáng nay anh chị uống trà hay cà phê?",
    "#tramhuongmoingay #vongtramhuong #sonmochuong"
   ]
  },
@@ -2560,32 +2560,32 @@
   "thu": "Thứ Năm",
   "time": "17:30",
   "no": 35,
-  "key": "H",
+  "key": "G",
   "variant": 0,
-  "reel": "1021849943516748",
-  "reel_views": "50K",
+  "reel": "2522450374845431",
+  "reel_views": "85K",
   "segs": [
    {
-    "clip": "IMG_9016",
-    "ss": 0.2,
+    "clip": "IMG_9112",
+    "ss": 3.6,
     "brand": false,
     "noflip": false,
     "prev": 0
    },
    {
-    "clip": "IMG_9039",
-    "ss": 0.2,
+    "clip": "IMG_9158",
+    "ss": 3.57,
     "brand": false,
-    "noflip": false,
-    "prev": 4.8
+    "noflip": true,
+    "prev": 0
    }
   ],
-  "motion": "zout",
+  "motion": "panL",
   "fx": "dust",
-  "dust": 1,
+  "dust": 3,
   "desc": [
-   "Lời cầu nguyện buổi sáng 🙏",
-   "Sáng nay anh chị uống trà hay cà phê?",
+   "Muốn đổi vận phải đổi tần số sống 👇",
+   "Mỗi lần gặp ác mộng anh chị thường làm gì?",
    "#tramhuongmoingay #vongtramhuong #sonmochuong"
   ]
  },
