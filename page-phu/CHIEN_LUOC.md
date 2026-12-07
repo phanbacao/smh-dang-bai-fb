@@ -110,3 +110,8 @@ Nguồn: https://www.facebook.com/professional_dashboard/content/content_library
 1. Tâm An: làm lại đúng 2 chủ đề thắng (lời khấn ngày lễ âm lịch kiểu mùng 1/rằm, số nén nhang/cách thắp) cho dịp âm lịch gần nhất, giữ khung 10:00–12:30 là khung đã viral.
 2. Page phụ: cần Cao duyệt bộ video tuần để có lại Reels; ưu tiên dạng "hỏi thẳng một hiểu lầm" (đen/nước/thơm) vì 3 bài nhiều xem nhất đều dạng này; giảm bài ảnh tĩnh.
 3. Cả 2 page: lượt xem tụt mạnh từ 04/12 → chưa tăng số bài; theo dõi thêm 1 tuần xem có hồi không. Chưa đủ điều kiện đề xuất lên bậc 20 bài/ngày.
+
+## Tối ưu cách làm (Cao dặn 07/12/2026: mỗi ngày tìm cách nhanh nhất, ít usage nhất)
+Mọi việc tự chạy đọc mục này đầu phiên và áp dụng. Việc kiểm tra 22:13 mỗi tối ghi thêm 1–3 dòng/ngày (ngày – vấn đề – cách mới – tiết kiệm).
+- 07/12 – Kiểm tra sáng 7:41 và tối 22:13 làm trùng nhau → Cao chọn gộp: tắt việc 7:41, chỉ còn 1 lần 22:13 (làm luôn phần số liệu, bình luận mồi, tổng kết tuần tối Chủ Nhật). Tiết kiệm ~1 phiên/ngày.
+- 07/12 – Chụp màn hình nhiều → Cao chọn: trên Chrome đọc chữ trên trang (get_page_text / JS lấy dữ liệu) và kiểm tra trạng thái bằng JS; chỉ chụp màn hình khi có lỗi hoặc cần bấm theo toạ độ. Không đọc lại file lớn đã đọc.
