@@ -2,7 +2,7 @@
 // @name         Smh dang bai fb kenh 1 CHAY THAT 6.15
 // @name:vi      Smh đăng bài FB kênh 1 (tự cập nhật — xem số bản trên popup)
 // @namespace    smh-dang-bai-fb-kenh1-chay-that
-// @version      6.37.2
+// @version      6.37.3
 // @description  Tự đăng bài mỗi ngày lên 3 fanpage: kênh 1 "Vòng Trầm Hương Sơn Mộc Hương ." (9 bài), kênh 2 "Trầm Hương Thủ Đức Sơn Mộc Hương" và kênh 3 "Sơn Mộc Hương - Trầm Chuẩn - Giá Chuẩn" (video theo sheet) — 1 file dùng chung cho Máy Giao (máy chính) và Máy Cao (máy dự phòng)
 // @match        https://www.facebook.com/*
 // @match        https://zgml41unmm8.sg.larksuite.com/wiki/*
@@ -52,7 +52,7 @@
   const MAY = lay('may6', '');                 // 'GIAO' | 'CAO' | '' (chưa chọn)
   const LA_GIAO = MAY === 'GIAO', LA_CAO = MAY === 'CAO';
   const TEN_MAY = LA_GIAO ? 'Máy Giao' : LA_CAO ? 'Máy Cao' : 'Máy chưa chọn';
-  const PHIEN_BAN = '6.37.2';
+  const PHIEN_BAN = '6.37.3';
   const TEN_HE_THONG = 'Đăng bài fb kênh 1';
   // mã riêng của tab này (giữ nguyên khi tải lại chính tab này; tab mới mở → mã mới)
   const MA_TAB = (() => { let id = null; try { id = sessionStorage.getItem('smhdb_ma_tab'); } catch (e) { /* */ }
@@ -259,6 +259,7 @@
     FB_TOKEN: '',
     CAM_XUC_CHON: ['hạnh phúc', 'hào hứng', 'tuyệt vời', 'tích cực', 'biết ơn', 'cảm kích', 'vui vẻ', 'thư giãn', 'hân hoan'],
     TRA_LOI_CMT_GH: true,  // (6.35) page phụ: tự trả lời bình luận (Máy Cao)
+    TAT_CMT_K1_MOI: true,  // (6.37.3) KÊNH 1 MỚI (/vongtramhuongsonmochuong1): TẮT bình luận tự động (không comment, không gửi bù). Đổi false để bật lại
     SUA_VIDEO_SAU_DANG: true,  // (6.11) video/manifest đăng xong: mở "Chỉnh sửa thước phim" gắn thẻ Trang Sơn Mộc Hương + cảm xúc
     // ---- (6.19) 3 KÊNH (3 fanpage). Kênh 1 giữ nguyên như cũ; kênh 2, 3 chỉ đăng video theo sheet ----
     //  cot: số thứ tự cột (A = 0): ngay = Ngày đăng, video = file video, cap = caption, tt = Trạng thái, link = nơi ghi link bài
@@ -3214,7 +3215,9 @@
     if (it.k && c.kenh[kenhCua(it.k)] === false) return ''; // (6.19) bỏ tick CTA Zalo của kênh nào thì kênh đó không comment CTA
     return `${chonCTA(it.k, ngay)}\n>>> ${c.link}`; // (6.12) không ghi chữ "CTA:" / "Link:"
   }
+  function tatCmtK1(kenh) { return !!CAI_DAT.TAT_CMT_K1_MOI && !K1_CU && (kenh || 1) === 1; } // (6.37.3)
   function canCmt(it, nd, chung, ngay) { // các comment cần có dưới bài (để kiểm và gửi bù)
+    if (tatCmtK1(it && it.k ? kenhCua(it.k) : 1)) return { text: [], anh: [] }; // (6.37.3) kênh 1 mới: tắt bình luận tự động
     if (it && it.k && (CAI_DAT.KENH[kenhCua(it.k)] || {}).khongCmt) { const g = (nd && nd.cmtGh) || []; return { text: g.filter((x) => x.k === 'text').map((x) => x.v), anh: g.filter((x) => x.k === 'anh').map((x) => x.v) }; } // (6.34) page phụ: chỉ comment theo lich.json (6.36)
     chung = chung || ((duLieu() || {}).chung) || { co: '', pool: [] };
     const it2 = it.k ? it : { loai: it.loai || 'video' };
@@ -4541,7 +4544,7 @@
     if (!t && hang.length) { const h = hang[0]; const m = mucKiem().find((x) => x.key === h.key); luu('hang_bu6', hang.slice(1)); if (m && !m.r.cmtOk) t = Object.assign({ tay: true }, m); }
     if (!t) return false;
     datKenh(t.laSlot ? kenhCua(t.key) : (t.r.kenh || 1)); // (6.19.3) bài soạn-ngày-mai của kênh 2, 3 đăng hôm nay: kiểm bằng đúng trang
-    const r = t.r; const can = r.can || canCmt({ loai: 'video' }, {});
+    const r = t.r; const can = tatCmtK1(t.laSlot ? kenhCua(t.key) : (t.r.kenh || 1)) ? { text: [], anh: [] } : (r.can || canCmt({ loai: 'video' }, {})); // (6.37.3)
     let kq;
     if (t.cache) kq = r.buCho;
     else {
@@ -4651,7 +4654,7 @@
     }
     luu('cho_tay6', null);
     if (p.mai) { // bài của ngày mai được bấm Đăng hôm nay: ghi vào "đăng ngoài lịch" hôm nay để kiểm/gửi comment, và đánh dấu ngày mai đã đăng (không đăng lại)
-      const can = (lay('ngay6_' + p.mai, { s: {} }).s[p.slot] || {}).can || canCmt({ loai: 'video' }, {});
+      const can = tatCmtK1(kenhCua(p.slot)) ? { text: [], anh: [] } : ((lay('ngay6_' + p.mai, { s: {} }).s[p.slot] || {}).can || canCmt({ loai: 'video' }, {})); // (6.37.3)
       const id = thay.id || 'mai_' + p.slot + '_' + Date.now();
       capNhatTT((s) => { s.ngoai[id] = { luc: thay.luc || Date.now(), id: thay.id || '', link: thay.link || '', text: String(p.text || '').slice(0, 300), kiem: [], can, giu: true, mai: p.mai, ten: p.ten, kenh: KENH_HT }; });
       if (p.video && p.loai === 4) await ghiKetQuaVideo({ loai: 4, slot: p.slot, ten: p.ten, ngay: p.mai, hang: p.hang, bai: p.text, link: thay.link || '' }); // (6.19.3) ghi "ĐÃ ĐĂNG" vào dòng ngày mai → máy kia ngày mai cũng không đăng lại

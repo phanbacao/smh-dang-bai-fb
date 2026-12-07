@@ -529,3 +529,11 @@ Thư mục `D:\GOOGLE DRIVE\Claude\smh-dang-bai-fb\` (gọi tắt là **THƯ M�
 - Sửa popup không mở rộng được: tab "Comment & Thẻ" đếm thẻ kênh 5 (page phụ, không có ô thẻ) → `dem(undefined).split` lỗi, cả phần mở rộng không vẽ. `dem` nhận chuỗi rỗng; `nhapThe` có `video5`; nội dung tab bọc try/catch — 1 tab lỗi chỉ hiện dòng báo lỗi, popup vẫn mở.
 - Bỏ hẳn báo cáo tuần Khanh Trầm Hương: `CAI_DAT.KHANH_BAT = false`, ẩn tab "Khanh TH", `tiepKhanh` huỷ việc dở `khanh_dang`.
 - Việc 18/11 (cột G 3 trạng thái, comment kênh 1 4 dòng, ảnh O2 + P2:P10) đã có từ 6.37.1 — không đổi.
+
+## Bản 6.37.3 (07/12/2026) — tắt bình luận tự động KÊNH 1 MỚI
+- Anh Cao yêu cầu: kênh 1 mới (/vongtramhuongsonmochuong1, page 61595055137817) KHÔNG tự comment nữa.
+- `CAI_DAT.TAT_CMT_K1_MOI = true` + hàm `tatCmtK1(kenh)` (chỉ áp khi KHÔNG ở chế độ kênh 1 cũ `K1_CU`). `canCmt` trả về rỗng cho mọi ô kênh 1 và bài đăng tay kênh 1 → không comment sau khi đăng, không gửi bù; kiểm comment coi là đủ.
+- Vá cả 2 chỗ dùng `r.can` đã lưu (kiểm/gửi bù, bài ngày mai đăng hôm nay) để bài đã lên lịch trước khi lên bản cũng không bị gửi bù.
+- Kênh 2, 3, Hà Xá, page phụ: giữ nguyên. Muốn bật lại: đổi `TAT_CMT_K1_MOI: false`.
+- Vá thẳng vào smh.user.js (du-an.tar.gz trên GitHub đang ở 6.37.1, chưa có 6.37.2) → lần build sau nhớ thêm đoạn này vào nguồn.
+- Kiểm: node --check đạt; giả lập cmt, kenh chạy hết không lỗi trang/trùng (môi trường giả không có Lark nên chỉ kiểm không vỡ).
