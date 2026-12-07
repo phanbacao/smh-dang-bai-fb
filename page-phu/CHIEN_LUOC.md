@@ -83,3 +83,25 @@ Chạy 2 lần/tuần (xem tác vụ định kỳ "Học hỏi page phụ"): tì
 - Mời người đã thả cảm xúc theo dõi trang (làm tay trong Chrome mỗi lần Cao nhắn, cần đăng nhập).
 - Quảng cáo mục tiêu Theo dõi Trang bằng bài hữu ích (Đo size / Thở 1 phút), 50.000đ/ngày × 3 ngày — cần nick Phan Cao + Cao xác nhận tổng tiền.
 - Reels mỗi ngày; chuỗi "30 ngày hiểu trầm".
+
+## Số liệu thật hằng tuần
+
+### Tuần 30/11–06/12/2026 (đọc 07/12/2026, Thư viện nội dung → tab Đã đăng, cột Lượt xem/Lượt theo dõi của từng bài)
+Nguồn: https://www.facebook.com/professional_dashboard/content/content_library (chuyển tư cách sang từng page). Số của từng bài là số tính đến sáng 07/12.
+
+**Trầm Hương Mỗi Ngày - SMH (page phụ)**
+- Người theo dõi: 15 (06/12: 15). Theo dõi mới từ bài trong tuần: 0. Tổng lượt xem 21 bài trong tuần: 579. Tuần trước: Không xác định được (chưa ghi).
+- Lưu ý: 28/11–01/12 không có bài nào; từ 05/12 không có Reels nào (bộ video tuần 05–11/12 chờ Cao duyệt); bài ảnh 11:30 và 19:30 ngày 05–06/12 lên trễ hoặc không lên.
+- Nhiều xem nhất: "Vòng trầm hương càng đen càng tốt?" 02/12 21:00 – 106 (https://www.facebook.com/61596079720520/posts/122116895883535990); "Đeo vòng trầm hương có nên để dính nước?" 03/12 13:00 – 103 (https://www.facebook.com/61596079720520/posts/122116922757535990); "Vòng trầm hương phải thơm nức mũi mới là thật?" 03/12 09:30 – 44 (https://www.facebook.com/61596079720520/posts/122116922313535990). Vì sao: cả 3 là Reels hỏi thẳng một hiểu lầm người mới hay gặp.
+- Ít xem nhất: "Gọi cho bố mẹ một cuộc" 06/12 07:43 – 5 (bài ảnh, https://www.facebook.com/61596079720520/posts/122118008775535990); "Vòng trầm hương bóng loáng mới là hàng đẹp?" 04/12 09:30 – 6 (https://www.facebook.com/61596079720520/posts/122116924719535990); "Một ngày bình thường cũng là một ngày đáng quý" 04/12 06:45 – 7 (https://www.facebook.com/61596079720520/posts/122116924383535990). Vì sao: bài ảnh tĩnh và Reels đăng từ 04/12 trở đi đều dưới 25 lượt xem — lượt xem cả page tụt mạnh từ 04/12.
+- Mốc: 150 người theo dõi vào 04/01/2027 → hiện 15, chưa đạt hướng.
+
+**Trầm Hương Tâm An**
+- Người theo dõi: 127. Theo dõi mới từ bài (cộng cột Lượt theo dõi): 128. Tổng lượt xem 35 bài trong tuần: 152.754. Tuần trước: Không xác định được (chưa ghi).
+- Nhiều xem nhất: "Lời khấn mùng 1 cho gia đạo" 02/12 10:00 – 78.234, 71 theo dõi; "Thắp nhang mấy nén là đúng" 03/12 12:30 – 70.490, 54 theo dõi; "Điềm báo khó giữ tiền trong nhà" 02/12 21:00 – 1.469. Vì sao: chủ đề lễ/khấn dân gian dùng được ngay (mùng 1, số nén nhang) + câu hỏi dễ trả lời.
+- Ít xem nhất: "Câu niệm trước khi mở hàng" 04/12 10:00 – 1; "Người xưa dạy về tiền bạc" 03/12 21:00 – 2; "3 thứ không nên để trên bàn" 02/12 19:30 – 3. Vì sao: chủ đề hẹp (chỉ người buôn bán) hoặc câu chung chung; từ 04/12 mọi bài đều dưới 20 lượt xem.
+
+**Đề xuất 3 cải tiến tuần 07–13/12**
+1. Tâm An: làm lại đúng 2 chủ đề thắng (lời khấn ngày lễ âm lịch kiểu mùng 1/rằm, số nén nhang/cách thắp) cho dịp âm lịch gần nhất, giữ khung 10:00–12:30 là khung đã viral.
+2. Page phụ: cần Cao duyệt bộ video tuần để có lại Reels; ưu tiên dạng "hỏi thẳng một hiểu lầm" (đen/nước/thơm) vì 3 bài nhiều xem nhất đều dạng này; giảm bài ảnh tĩnh.
+3. Cả 2 page: lượt xem tụt mạnh từ 04/12 → chưa tăng số bài; theo dõi thêm 1 tuần xem có hồi không. Chưa đủ điều kiện đề xuất lên bậc 20 bài/ngày.
