@@ -1,0 +1,20 @@
+(async()=>{const P=window.__P;const sl=ms=>new Promise(r=>setTimeout(r,ms));
+const D=()=>[...document.querySelectorAll('[role=dialog]')].filter(d=>d.offsetParent).pop()||document;
+const btn=(t,root)=>[...(root||D()).querySelectorAll('[role=button],button')].filter(e=>e.offsetParent&&e.innerText.trim()===t).pop();
+const wait=async(f,ms,msg)=>{const t0=Date.now();while(Date.now()-t0<ms){try{const v=f();if(v)return v}catch(e){}await sl(500)}throw new Error('qua gio: '+msg)};
+const log=[];
+const blob=await (await fetch(P.url)).blob(); if(blob.size<100000) throw new Error('tai file loi '+blob.size);
+const inp=await wait(()=>[...document.querySelectorAll('input[type=file]')].find(i=>/video/.test(i.accept||'video'))||document.querySelector('input[type=file]'),15000,'o chon tep');
+const dt=new DataTransfer();dt.items.add(new File([blob],P.ten,{type:blob.type||'video/mp4'}));inp.files=dt.files;inp.dispatchEvent(new Event('change',{bubbles:true}));log.push('da tai '+Math.round(blob.size/1024)+'KB');
+await wait(()=>{const b=btn('Tiếp');return b&&b.getAttribute('aria-disabled')!=='true'&&b},60000,'nut Tiep 1');await sl(1500);btn('Tiếp').click();
+const nh=await wait(()=>btn('Nhạc'),15000,'nut Nhac');await sl(800);nh.click();
+const s=await wait(()=>[...D().querySelectorAll('input')].find(i=>i.placeholder==='Tìm kiếm âm thanh'),10000,'o tim am thanh');
+s.focus();const set=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;set.call(s,P.nhac);s.dispatchEvent(new Event('input',{bubbles:true}));
+const it=await wait(()=>[...D().querySelectorAll('[role=button]')].find(e=>e.offsetParent&&e.innerText.startsWith(P.chon)),15000,'bai nhac');it.click();await sl(2500);
+await wait(()=>btn('Xong'),5000,'Xong nhac');
+await wait(()=>/an toàn để đăng/.test(D().innerText),60000,'kiem tra an toan');
+btn('Xong').click();await sl(1500);
+await wait(()=>btn('Tiếp'),10000,'Tiep 2');btn('Tiếp').click();
+const ed=await wait(()=>D().querySelector('[contenteditable=true]'),15000,'o mo ta');ed.focus();
+P.mota.forEach((l,i)=>{if(i)document.execCommand('insertLineBreak');document.execCommand('insertText',false,l)});await sl(800);
+log.push('mo ta: '+JSON.stringify(ed.innerText));window.__KQ=log;return log})()
