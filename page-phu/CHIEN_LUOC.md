@@ -115,3 +115,5 @@ Nguồn: https://www.facebook.com/professional_dashboard/content/content_library
 Mọi việc tự chạy đọc mục này đầu phiên và áp dụng. Việc kiểm tra 22:13 mỗi tối ghi thêm 1–3 dòng/ngày (ngày – vấn đề – cách mới – tiết kiệm).
 - 07/12 – Kiểm tra sáng 7:41 và tối 22:13 làm trùng nhau → Cao chọn gộp: tắt việc 7:41, chỉ còn 1 lần 22:13 (làm luôn phần số liệu, bình luận mồi, tổng kết tuần tối Chủ Nhật). Tiết kiệm ~1 phiên/ngày.
 - 07/12 – Chụp màn hình nhiều → Cao chọn: trên Chrome đọc chữ trên trang (get_page_text / JS lấy dữ liệu) và kiểm tra trạng thái bằng JS; chỉ chụp màn hình khi có lỗi hoặc cần bấm theo toạ độ. Không đọc lại file lớn đã đọc.
+- 08/12 – Bình luận mồi tốn nhiều bước → mở bài bằng https://www.facebook.com/<id page>/posts/<id bài> (id bài = số thứ 2 khi giải base64 content_id trong Thư viện nội dung), JS bấm nút "Bình luận, N" rồi focus ô "Bình luận dưới tên <page>" và gõ + Enter: 2 lệnh/bài. Không để JS chờ lâu (>40 giây là treo) — giãn cách bằng lệnh chờ của Chrome.
+- 08/12 – Hẹn giờ cả tuần cho page phụ (Reels + ảnh): ngày nào chưa hẹn thì phụ thuộc thanh ĐĂNG BÀI; thanh TẮT là ngày đó thiếu bài ảnh → kiểm tối phải nhìn trạng thái thanh trước.
